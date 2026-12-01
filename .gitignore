@@ -1,0 +1,29 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Local vector stores and evaluation output
+preprocessed_db/
+vector_db/
+chroma_db/
+chroma/
+evaluation/results/
+
+# Logs and OS files
+*.log
+.DS_Store

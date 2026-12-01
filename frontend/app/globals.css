@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+button, textarea, input { font: inherit; }
+button:focus-visible, textarea:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #326ce5; outline-offset: 3px; }
+.brand-mark { display: flex; height: 36px; width: 36px; align-items: center; justify-content: center; border-radius: 11px; background: #275dd3; color: white; }
+.header-button { display: inline-flex; height: 38px; align-items: center; gap: 8px; border-radius: 9px; padding: 0 10px; font-size: 13px; font-weight: 600; color: #64748b; transition: color .15s, background .15s; }
+.header-button:hover { color: #275dd3; background: #f3f7ff; }
+.welcome-icon { display: flex; height: 52px; width: 52px; align-items: center; justify-content: center; border: 1px solid #d9e7ff; border-radius: 17px; background: #eef5ff; color: #326ce5; }
+.suggestion { min-height: 87px; border: 1px solid #e3e8ef; border-radius: 13px; background: #fff; padding: 15px 17px; box-shadow: 0 2px 6px rgba(26,48,80,.025); transition: border .16s, box-shadow .16s, transform .16s; }
+.suggestion:hover { transform: translateY(-2px); border-color: #b9d0fb; box-shadow: 0 7px 20px rgba(37,77,140,.07); }
+.assistant-avatar { background: #eaf2ff; color: #275dd3; }
+.composer-wrap { background: linear-gradient(0deg, #fbfcfe 78%, rgba(251,252,254,.90)); }
+.composer { box-shadow: 0 6px 24px rgba(26,48,80,.07), 0 1px 4px rgba(26,48,80,.04); }
+.thinking-dots { display: inline-flex; align-items: center; gap: 3px; }
+.thinking-dots i { width: 4px; height: 4px; border-radius: 50%; background: #5b83cf; animation: pulse 1s ease-in-out infinite; }
+.thinking-dots i:nth-child(2) { animation-delay: .15s; }.thinking-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes pulse { 0%, 80%, 100% { opacity: .35; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

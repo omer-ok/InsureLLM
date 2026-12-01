@@ -1,0 +1,20 @@
+[project]
+name = "insurellm"
+version = "0.1.0"
+description = "A retrieval-augmented assistant for the Insurellm knowledge base"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "chromadb",
+    "fastapi>=0.165.0",
+    "openai",
+    "pydantic>=2",
+    "python-dotenv",
+    "tenacity",
+    "tqdm",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+]
